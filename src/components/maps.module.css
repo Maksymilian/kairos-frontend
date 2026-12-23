@@ -1,0 +1,88 @@
+.frame,
+.placeFrame,
+.pickerFrame {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: var(--mist);
+}
+
+.frame {
+  height: 100%;
+  min-height: 320px;
+}
+
+.placeFrame {
+  height: 200px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line);
+}
+
+.pickerFrame {
+  height: 300px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--line-strong);
+}
+
+.pin {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border: 2px solid var(--white);
+  border-radius: 50% 50% 50% 6px;
+  transform: rotate(-45deg);
+  background: var(--deep-teal);
+  color: var(--white);
+  box-shadow: var(--shadow-2);
+  cursor: pointer;
+  transition:
+    background-color var(--duration) var(--ease-out),
+    box-shadow var(--duration) var(--ease-out);
+}
+
+.pin > svg {
+  transform: rotate(45deg);
+}
+
+.pin[data-selected='true'] {
+  background: var(--sunshine);
+  color: var(--deep-teal);
+}
+
+.pin:focus-visible {
+  border-radius: 50% 50% 50% 6px;
+  box-shadow: var(--focus);
+}
+
+.count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  transform: rotate(45deg);
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: var(--radius-pill);
+  background: var(--white);
+  color: var(--deep-teal);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  line-height: 20px;
+  text-align: center;
+  box-shadow: var(--shadow-1);
+}
+
+.me {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--teal);
+  color: var(--white);
+  border: 3px solid var(--white);
+  box-shadow: 0 0 0 6px rgb(0 158 152 / 0.25);
+}

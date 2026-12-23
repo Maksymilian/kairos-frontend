@@ -1,0 +1,12 @@
+.avatar {
+  display: inline-block;
+  flex: none;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--mist);
+  box-shadow: 0 0 0 2px var(--white);
+}
+
+.placeholder {
+  background: linear-gradient(135deg, var(--mist), var(--sunshine-soft));
+}

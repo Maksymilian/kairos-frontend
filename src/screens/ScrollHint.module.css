@@ -1,0 +1,84 @@
+/*
+ * Three chevrons, one under the other, shimmering as the colours flow down through them, and rolling downwards. Deep
+ * teal, teal and a darker sunshine on the light bands; aqua, mist and sunshine on the deep teal ones.
+ */
+.hint {
+  --shimmer: linear-gradient(180deg, var(--deep-teal), var(--teal) 25%, #e0a100 50%, var(--teal-ink) 75%, var(--deep-teal));
+  position: absolute;
+  inset-inline: 0;
+  margin-inline: auto;
+  bottom: max(var(--space-5), env(safe-area-inset-bottom));
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: 56px;
+  padding: var(--space-3) 0;
+  border-radius: var(--radius-pill);
+  transition: background-color var(--duration) var(--ease-out);
+}
+
+.hint:hover {
+  background: rgb(0 77 75 / 0.06);
+}
+
+.onDark {
+  --shimmer: linear-gradient(180deg, #5cc0b8, #b9ecdf 25%, var(--sunshine) 50%, var(--sunshine-soft) 75%, #5cc0b8);
+}
+
+.onDark:hover {
+  background: rgb(255 255 255 / 0.08);
+}
+
+.chevron {
+  display: block;
+  width: 30px;
+  height: 14px;
+  /* One 48px period per tile: tiled at the chevron's own 14px, the sunshine would never flow in. */
+  background: var(--shimmer) 0 0 / 100% 48px;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 14'%3E%3Cpath d='M3 3l12 8 12-8' fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+    center / 100% 100% no-repeat;
+  animation:
+    shimmer 2.4s linear infinite,
+    roll 1.8s ease-in-out infinite;
+}
+
+/* Each chevron 16px lower: the colours reach it a third of the gradient's period later, and so does the roll. */
+.chevron:nth-child(2) {
+  animation-delay: -1.6s, 0.2s;
+}
+
+.chevron:nth-child(3) {
+  animation-delay: -0.8s, 0.4s;
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 0 0;
+  }
+
+  to {
+    background-position: 0 48px;
+  }
+}
+
+@keyframes roll {
+  0%,
+  100% {
+    opacity: 0.55;
+    translate: 0 -2px;
+  }
+
+  45% {
+    opacity: 1;
+    translate: 0 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chevron {
+    animation: none;
+  }
+}

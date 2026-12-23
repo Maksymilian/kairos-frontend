@@ -1,0 +1,122 @@
+.back {
+  align-self: flex-start;
+  margin-left: calc(var(--space-3) * -1);
+}
+
+.skeleton {
+  height: 320px;
+}
+
+.kind {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: 650;
+  color: var(--sand);
+}
+
+.kindIcon {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: #d5efec;
+  color: var(--deep-teal);
+}
+
+.kindIcon[data-tone='sun'] {
+  background: var(--sunshine-soft);
+}
+
+.fact {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--sand);
+}
+
+.fact svg {
+  color: var(--sunshine);
+}
+
+.actionsCard {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.cancel {
+  color: var(--danger);
+  margin-left: calc(var(--space-3) * -1);
+}
+
+.cancel:hover {
+  background: var(--danger-soft);
+}
+
+.confirm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  width: 100%;
+  padding: var(--space-4);
+  border: 1px solid #f0c2bd;
+  border-radius: var(--radius-md);
+  background: var(--danger-soft);
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.section h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-lg);
+}
+
+.person {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.people {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--space-3);
+}
+
+.versions {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.versions li {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-3);
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.versionNumber {
+  font-weight: 700;
+  color: var(--deep-teal);
+}

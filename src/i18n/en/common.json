@@ -1,0 +1,317 @@
+{
+  "common": {
+    "loading": "Loading…",
+    "back": "Back",
+    "dismiss": "Dismiss",
+    "loadFailed": "This couldn't be loaded. Check your connection and try again.",
+    "mapUnavailable": "The map couldn't load. Reload the page once you're online."
+  },
+  "nav": {
+    "label": "Main",
+    "home": "Oryo – discover",
+    "skip": "Skip to content",
+    "discover": "Discover",
+    "meetings": "Joined",
+    "organize": "Organize",
+    "me": "Me"
+  },
+  "landing": {
+    "tagline": "More than everyday",
+    "wavelength": {
+      "title": "Find people on your wavelength.",
+      "text": "A happening on Oryo is something concrete: a place, a time and a set number of places. When one of them is free, it can be yours."
+    },
+    "how": {
+      "title": "From a free place to a real meeting",
+      "look": {
+        "title": "Look around",
+        "text": "Oryo shows happenings with a free place within 10 km, nearest first. Choose the distance and the categories you like."
+      },
+      "join": {
+        "title": "Join",
+        "text": "Take the place straight away, or ask the organizer to accept you if the happening needs approval."
+      },
+      "meet": {
+        "title": "Meet up",
+        "text": "Once you've joined, you see the exact meeting point. Everyone else sees only the area."
+      }
+    },
+    "example": {
+      "title": "Padel for four",
+      "time": "Today, 18:30",
+      "distance": "1.2 km away",
+      "yourPlace": "Your place?",
+      "alreadyIn": "Already in: {{names}}",
+      "caption": "An example of a happening on Oryo"
+    },
+    "organize": {
+      "title": "Organising? Fill every place.",
+      "text": "When someone withdraws, their place goes straight back to discovery, so someone nearby can take it.",
+      "places": "Set the place, the time and the number of places, from 2 to 100.",
+      "approval": "Let people join at once, or accept each request yourself.",
+      "drafts": "Edit at your own pace: changes stay hidden until you publish them.",
+      "withdrew": "Someone withdrew. The place is back in discovery.",
+      "filled": "Someone nearby took it. Every place is filled."
+    },
+    "nickname": {
+      "title": "A nickname instead of a photo",
+      "text": "When you sign up, Oryo gives you a unique nickname and an animated avatar to go with it. Sign-up asks only for your e-mail address: no name, phone number or photo.",
+      "verified": "Everyone confirms their e-mail address before taking part.",
+      "location": "Only people who joined see the exact meeting point; everyone else sees an area of about 300 m.",
+      "caption": "Some of the nicknames Oryo gives out"
+    },
+    "closing": {
+      "title": "Padel tonight? Board games on Sunday?",
+      "text": "23 categories and more than 400 kinds of activity, from sport to languages.",
+      "join": "Join Oryo",
+      "haveAccount": "I already have an account"
+    },
+    "scrollDown": "Scroll down"
+  },
+  "auth": {
+    "logIn": "Log in",
+    "signUp": "Create account",
+    "logOut": "Log out",
+    "logInAgain": "Log in again",
+    "failed": "Logging in didn't work. Please try again.",
+    "offlineLogin": "Connect to the internet to finish logging in.",
+    "sessionFailed": "Oryo can't be reached right now. Please try again in a moment.",
+    "sessionRejected": "Oryo couldn't confirm your login. Log out and log in again.",
+    "tryAgain": "Try again"
+  },
+  "verify": {
+    "title": "Confirm your e-mail address",
+    "body": "We sent you a link. Open it, then come back here: after that you can find and organise happenings.",
+    "yourNickname": "Your nickname: {{nickname}}",
+    "checkAgain": "I've confirmed it",
+    "resend": "Send the e-mail again",
+    "sent": "E-mail sent",
+    "notYet": "Your address isn't confirmed yet. Open the link in the e-mail first.",
+    "resendFailed": "The e-mail couldn't be sent. Wait a minute and try again."
+  },
+  "discover": {
+    "title": "Nearby",
+    "locateLead": "See happenings with a free place around you.",
+    "useLocation": "Use my location",
+    "locating": "Finding you…",
+    "updateLocation": "Update location",
+    "locationPrivacy": "Your position stays on this device; only the search sends it to Oryo.",
+    "locationDenied": "Location is blocked. Move the map to your area and tap “Search here”.",
+    "locationUnavailable": "Your location isn't available. Move the map to your area and tap “Search here”.",
+    "radius": "Distance",
+    "categories": "Categories",
+    "all": "All",
+    "allCategories": "all categories",
+    "selectedCount_one": "{{count}} selected",
+    "selectedCount_other": "{{count}} selected",
+    "mapLabel": "Map of happenings",
+    "yourPosition": "Your position",
+    "searchHere": "Search here",
+    "noPositionYet": "Share your location or move the map to search",
+    "searching": "Searching…",
+    "resultCount_one": "{{count}} happening within {{radius}}",
+    "resultCount_other": "{{count}} happenings within {{radius}}",
+    "pinGroup_one": "{{count}} happening here: {{titles}}",
+    "pinGroup_other": "{{count}} happenings here: {{titles}}",
+    "away": "{{distance}} away",
+    "replacement": "Replacement needed",
+    "empty": "No happenings with a free place here right now. Try a larger distance or other categories.",
+    "widen": "Search twice as far",
+    "failed": "The search didn't work. Please try again.",
+    "offlineResults": "You're offline: these are the results of your last search.",
+    "offlineNoResults": "You're offline, and there's nothing saved for this yet."
+  },
+  "catalog": {
+    "failed": "The categories couldn't be loaded.",
+    "notAvailable": "Oryo isn't available in your country yet."
+  },
+  "happening": {
+    "untitled": "Untitled happening",
+    "freePlaces_one": "{{count}} free place",
+    "freePlaces_other": "{{count}} free places",
+    "deadline": "Joining closes {{time}}",
+    "occupancy": "{{occupied}} of {{maximum}} places taken",
+    "organizer": "Organizer",
+    "manage": "Manage",
+    "join": "Join",
+    "askToJoin": "Ask to join",
+    "approvalNote": "The organizer accepts each request. You'll see the answer under Joined.",
+    "withdraw": "Leave the happening",
+    "withdrawRequest": "Withdraw request",
+    "joinQueued": "Your request will be sent when you're back online.",
+    "withdrawQueued": "Leaving will be sent when you're back online.",
+    "place": "Place",
+    "exactPlace": "Map with the exact meeting point",
+    "approximatePlace": "Map with the approximate area",
+    "exactPlaceNote": "The exact meeting point. Only people who joined see it.",
+    "approximatePlaceNote": "Approximate area (about 300 m). The exact place is shown once you've joined.",
+    "participants_one": "{{count}} person taking part",
+    "participants_other": "{{count}} people taking part",
+    "notFound": "This happening isn't available",
+    "notFoundBody": "It may have been cancelled, or it isn't public.",
+    "statusExplained": {
+      "REQUESTED": "Waiting for the organizer to accept.",
+      "ACCEPTED": "Accepted, reserving your place.",
+      "JOINED": "You're in. See you there!",
+      "WITHDRAWN": "You left this happening.",
+      "REJECTED": "Your request wasn't accepted."
+    },
+    "yourPlace": "Your place?"
+  },
+  "meetingStatus": {
+    "REQUESTED": "Waiting",
+    "ACCEPTED": "Accepted",
+    "JOINED": "Joined",
+    "WITHDRAWN": "Left",
+    "REJECTED": "Not accepted"
+  },
+  "happeningStatus": {
+    "CREATED": "Draft",
+    "OPEN": "Open",
+    "FULLY_BOOKED": "Full",
+    "CANCELLED": "Cancelled",
+    "EXPIRED": "Expired",
+    "COMPLETED": "Took place"
+  },
+  "meetings": {
+    "title": "Joined",
+    "upcoming": "Coming up",
+    "waiting": "Waiting for the organizer",
+    "earlier": "Earlier",
+    "empty": "You haven't joined any happening yet.",
+    "findOne": "Find one nearby",
+    "lead": "Where you're going, and where you're waiting for a yes."
+  },
+  "organize": {
+    "title": "Your happenings",
+    "new": "New happening",
+    "drafts": "Drafts",
+    "open": "Open",
+    "past": "Past",
+    "empty": "You haven't organised anything yet. Create a happening: it stays a hidden draft until you publish it.",
+    "unpublished": "Unpublished changes",
+    "lead": "Happenings you organise, from drafts to finished ones."
+  },
+  "form": {
+    "newTitle": "New happening",
+    "editTitle": "Edit happening",
+    "publishedNote": "This happening is published. Your changes stay hidden until you publish them.",
+    "title": "Title",
+    "category": "Category",
+    "activityType": "Activity",
+    "choose": "Choose…",
+    "catalogNeedsPlace": "Pick the place on the map first: the categories depend on the country.",
+    "place": "Meeting point",
+    "placeHint": "Tap the map to set the exact place, drag the pin, or use your position. Others see only the approximate area until they join.",
+    "placeMapLabel": "Map for choosing the meeting point",
+    "placeChosen": "Place set",
+    "startsAt": "Starts",
+    "endsAt": "Ends",
+    "joiningDeadline": "Joining closes",
+    "capacity": "Number of people",
+    "capacityHint": "2–100, you included.",
+    "requiresApproval": "I accept each request",
+    "requiresApprovalHint": "Otherwise people join at once while there's a free place.",
+    "description": "Description (optional)",
+    "publish": "Publish",
+    "saveDraft": "Save as draft",
+    "saveAndPublish": "Save and publish",
+    "saveChanges": "Save changes",
+    "fixErrors": "Please correct the marked fields.",
+    "required": "Fill this in before publishing.",
+    "titleTooLong": "Use at most 120 characters.",
+    "capacityRange": "Enter a whole number from 2 to 100.",
+    "endAfterStart": "The end must be after the start.",
+    "deadlineBeforeStart": "Joining must close no later than the start.",
+    "inFuture": "The start must be in the future.",
+    "useMyPosition": "Use my position"
+  },
+  "manage": {
+    "actions": "Actions",
+    "draftNote": "Only you can see this draft. Publish it so people nearby can find it.",
+    "unpublishedNote": "You have changes that others don't see yet.",
+    "publish": "Publish",
+    "publishChanges": "Publish changes",
+    "edit": "Edit",
+    "viewAsOthers": "See it as others do",
+    "complete": "Mark as taken place",
+    "cancel": "Cancel the happening",
+    "cancelConfirm": "Cancel this happening? Everyone who joined or asked to join will see it's cancelled. This can't be undone.",
+    "cancelYes": "Yes, cancel it",
+    "cancelNo": "Keep it",
+    "requests_one": "{{count}} request",
+    "requests_other": "{{count}} requests",
+    "noRequests": "No open requests.",
+    "requestedAt": "Asked {{time}}",
+    "accept": "Accept",
+    "joined_one": "{{count}} person joined",
+    "joined_other": "{{count}} people joined",
+    "joinedAt": "Joined {{time}}",
+    "nobodyYet": "Nobody has joined yet.",
+    "versions": "Published versions",
+    "version": "Version {{number}}",
+    "restoredFrom": "restored from version {{number}}",
+    "notPublishedYet": "Requests and participants appear here once you publish."
+  },
+  "me": {
+    "title": "Me",
+    "nicknameNote": "Your nickname and avatar are how others see you.",
+    "reputation": "of {{max}} reputation points",
+    "language": "Language",
+    "languageNote": "Saved in your account, so Oryo speaks it on every device. Until you choose, Oryo goes by your browser and time zone.",
+    "logoutQueued_one": "{{count}} action hasn't been sent yet. If you log out now, it will be lost.",
+    "logoutQueued_other": "{{count}} actions haven't been sent yet. If you log out now, they will be lost.",
+    "logoutAnyway": "Log out anyway",
+    "stay": "Stay logged in"
+  },
+  "person": {
+    "unknown": "Oryo user"
+  },
+  "outbox": {
+    "waiting": "Waiting to send",
+    "offline": "You're offline. You can still look around; changes are sent when you're back.",
+    "offlineQueued_one": "You're offline. {{count}} change will be sent when you're back.",
+    "offlineQueued_other": "You're offline. {{count}} changes will be sent when you're back.",
+    "sending_one": "Sending {{count}} change…",
+    "sending_other": "Sending {{count}} changes…",
+    "pausedForLogin_one": "{{count}} change waits until you log in again.",
+    "pausedForLogin_other": "{{count}} changes wait until you log in again.",
+    "failed": {
+      "create": "“{{label}}” wasn't created.",
+      "edit": "Your changes to “{{label}}” weren't saved.",
+      "publish": "“{{label}}” wasn't published.",
+      "join": "You didn't join “{{label}}”.",
+      "withdraw": "Leaving “{{label}}” didn't work.",
+      "accept": "The request for “{{label}}” wasn't accepted.",
+      "cancel": "“{{label}}” wasn't cancelled.",
+      "complete": "“{{label}}” wasn't marked as taken place.",
+      "languages": "“{{label}}” wasn't saved as your language."
+    }
+  },
+  "errors": {
+    "HAPPENING_FULL": "The happening is full.",
+    "JOINING_DEADLINE_PASSED": "Joining has closed.",
+    "HAPPENING_CLOSED": "The happening doesn't take requests any more.",
+    "ALREADY_PARTICIPATING": "You've already asked to join.",
+    "INVALID_CONTENT": "Some details aren't valid.",
+    "INVALID_STATUS": "This isn't possible in the happening's current state.",
+    "NOT_ORGANIZER": "Only the organizer can do this.",
+    "NOT_A_PARTICIPANT": "Only people who joined can see this.",
+    "CAPACITY_BELOW_OCCUPIED": "More people have already joined than this number.",
+    "MISSING_REQUIRED_FIELDS": "Fill in the missing details before publishing.",
+    "NOTHING_TO_PUBLISH": "There's nothing new to publish.",
+    "DRAFT_NOT_EMPTY": "Publish or discard your changes first.",
+    "VERSION_LIMIT_REACHED": "This happening can't have more versions.",
+    "UNKNOWN_VERSION": "That version doesn't exist.",
+    "VERSION_CONFLICT": "Someone changed this at the same time. Please try again.",
+    "EMAIL_NOT_VERIFIED": "Confirm your e-mail address first.",
+    "NOT_FOUND": "The happening isn't available any more.",
+    "HAPPENING_NOT_CREATED": "The happening it belongs to wasn't created.",
+    "UNKNOWN": "Something went wrong. Please try again."
+  },
+  "location": {
+    "title": "Happenings around you",
+    "body": "Oryo shows happenings with a free place near you, nearest first. Let your browser share your position: your answer is remembered on this device and we won't ask again.",
+    "skip": "Not now"
+  }
+}

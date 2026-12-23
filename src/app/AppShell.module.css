@@ -1,0 +1,205 @@
+.shell {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.skip {
+  position: absolute;
+  left: var(--space-3);
+  top: -100px;
+  z-index: 20;
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-pill);
+  background: var(--deep-teal);
+  color: var(--sand);
+  font-weight: 650;
+}
+
+.skip:focus-visible {
+  top: var(--space-2);
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--header-height);
+  padding: 0 var(--space-5);
+  background: rgb(244 248 245 / 0.94);
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch);
+}
+
+.brand img {
+  display: block;
+  height: 28px;
+  width: auto;
+}
+
+.nav {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.navLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--touch);
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-pill);
+  color: var(--ink-muted);
+  font-weight: 650;
+  text-decoration: none;
+  transition:
+    background-color var(--duration) var(--ease-out),
+    color var(--duration) var(--ease-out);
+}
+
+.navLink:hover {
+  color: var(--deep-teal);
+  background: var(--mist);
+}
+
+.navLink:global(.active) {
+  color: var(--sand);
+  background: var(--deep-teal);
+}
+
+.navIcon {
+  display: inline-grid;
+  place-items: center;
+}
+
+.navLink:global(.active) .navIcon {
+  color: var(--sunshine);
+}
+
+/* "Me" is the user's own avatar; the active tab rings it in sunshine. */
+.navAvatar {
+  margin-block: -4px;
+}
+
+.navLink:global(.active) .navAvatar {
+  box-shadow: 0 0 0 2px var(--sunshine);
+}
+
+.navLink:focus-visible {
+  border-radius: var(--radius-pill);
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-3);
+  padding: var(--space-2) var(--space-4);
+  background: var(--deep-teal);
+  color: var(--sand);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.bannerWarn {
+  background: var(--sunshine-soft);
+  color: var(--deep-teal);
+}
+
+.notices {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4) 0;
+  max-width: 760px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.notice {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid #f0c2bd;
+  border-radius: var(--radius-md);
+  background: var(--danger-soft);
+  color: #5c1410;
+  font-size: var(--text-sm);
+}
+
+@media (max-width: 720px) {
+  .header {
+    padding: 0 var(--space-4);
+  }
+
+  .nav {
+    position: fixed;
+    inset: auto 0 0 0;
+    z-index: 10;
+    justify-content: space-around;
+    gap: 0;
+    height: calc(var(--tabbar-height) + env(safe-area-inset-bottom));
+    padding: 0 var(--space-2) env(safe-area-inset-bottom);
+    background: var(--white);
+    border-top: 1px solid var(--line);
+  }
+
+  .navLink {
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+    padding: 0;
+    border-radius: var(--radius-md);
+    font-size: var(--text-xs);
+  }
+
+  .navLink:global(.active) {
+    background: transparent;
+    color: var(--deep-teal);
+    font-weight: 750;
+  }
+
+  /* Phones: the active tab's icon sits on a sunshine pill. */
+  .navIcon {
+    width: 56px;
+    height: 30px;
+    border-radius: var(--radius-pill);
+    transition: background-color var(--duration) var(--ease-out);
+  }
+
+  .navLink:global(.active) .navIcon {
+    background: var(--sunshine);
+    color: var(--deep-teal);
+  }
+
+  .navAvatar {
+    margin-block: 0;
+  }
+
+  .navLink:global(.active) .navAvatar {
+    box-shadow: 0 0 0 2px var(--white);
+  }
+
+  .main {
+    padding-bottom: calc(var(--tabbar-height) + env(safe-area-inset-bottom));
+  }
+}

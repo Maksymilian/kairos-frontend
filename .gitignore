@@ -1,24 +1,28 @@
-# Nestjs specific
-/dist
-/node_modules
-/build
-/tmp
+# Dependencies and builds
+node_modules
+dist
+dist-ssr
+
+# Environment (copy .env.example to .env)
+.env
+.env.*
+!.env.example
+*.local
+
+# Tests
+coverage
+test-results
+playwright-report
+blob-report
 
 # Logs
 logs
 *.log
-npm-debug.log*
 pnpm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-lerna-debug.log*
 
-# dotenv environment variable files
-.env
-.env.development
-.env.test
-.env.production
-
-# temp directory
-.temp
-.tmp
+# Editors and OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.sw?
