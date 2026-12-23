@@ -1,0 +1,65 @@
+.seats {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.face {
+  box-shadow: 0 0 0 2px var(--white);
+}
+
+.taken,
+.free {
+  display: grid;
+  place-items: center;
+  flex: none;
+  border-radius: 50%;
+}
+
+.taken {
+  background: var(--teal);
+  color: var(--white);
+}
+
+/* An open place: the dashed sunshine seat, calling gently. */
+.free {
+  position: relative;
+  border: 2px dashed var(--sunshine);
+  background: #fffaeb;
+  color: var(--deep-teal);
+}
+
+.free::after {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border: 2px solid var(--sunshine);
+  border-radius: 50%;
+  opacity: 0;
+  animation: call 2.6s var(--ease-out) 1s infinite;
+}
+
+@keyframes call {
+  0% {
+    scale: 1;
+    opacity: 0.7;
+  }
+
+  70%,
+  100% {
+    scale: 1.5;
+    opacity: 0;
+  }
+}
+
+.more {
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .free::after {
+    animation: none;
+  }
+}

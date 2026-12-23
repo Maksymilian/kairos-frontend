@@ -1,0 +1,180 @@
+.landing {
+  background: #faf6f0;
+}
+
+/* Smooth scrolling for the chevrons' jumps to the next section, unless the user prefers less motion. */
+@media (prefers-reduced-motion: no-preference) {
+  :global(html):has(.landing) {
+    scroll-behavior: smooth;
+  }
+}
+
+/*
+ * The first screen fills the window: bar, sky and the wavelength section. Any room left over goes to the sky above the
+ * waves, so the next section always starts below the fold.
+ */
+.screen {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+.bar {
+  padding: var(--space-3) clamp(var(--space-4), 3vw, var(--space-6));
+}
+
+.logo {
+  display: block;
+  height: clamp(28px, 20px + 1.6vw, 40px);
+  width: auto;
+}
+
+/*
+ * The sky: at least the waves' height, and whatever the first screen has to spare. The account panel floats in it,
+ * over the top of the waves: in the middle on phones, on the right edge of the content below on wide screens.
+ */
+.sky {
+  --waves-height: clamp(80px, 18vw, 220px);
+  position: relative;
+  flex: 1 0 auto;
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  min-height: var(--waves-height);
+  padding: var(--space-4) var(--space-5) calc(var(--waves-height) * 0.4);
+  overflow: hidden;
+}
+
+@media (min-width: 880px) {
+  .sky {
+    justify-items: end;
+    padding-inline: max(var(--space-5), (100% - 1080px) / 2);
+  }
+}
+
+/*
+ * Frosted glass, so the waves keep moving behind the two ways in. Its corners follow the buttons' pills: the buttons'
+ * radius plus the panel's padding.
+ */
+.panel {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: var(--space-2);
+  width: min(100%, 20rem);
+  padding: var(--space-3);
+  border: 1px solid rgb(255 255 255 / 0.75);
+  border-radius: calc(26px + var(--space-3));
+  background: rgb(255 255 255 / 0.42);
+  backdrop-filter: blur(14px) saturate(1.4);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.8),
+    0 24px 48px -20px rgb(0 77 75 / 0.4);
+}
+
+.cta {
+  min-height: 52px;
+  font-size: var(--text-lg);
+}
+
+.notice {
+  text-align: center;
+}
+
+/*
+ * The first screen's chevrons: with two columns the gap between them is free, so they sit at the bottom of the window
+ * even when the first screen runs past it (two classes, to win over the hint's own placement whatever the CSS order).
+ */
+@media (min-width: 880px) {
+  .screen > .scrollHint {
+    top: calc(min(100%, 100dvh) - max(var(--space-5), env(safe-area-inset-bottom)));
+    bottom: auto;
+    translate: 0 -100%;
+  }
+}
+
+/* 2px below the sky's edge, which clips them: the shore meets the band below with no antialiased seam. */
+.waves {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: calc(var(--waves-height) + 2px);
+  pointer-events: none;
+}
+
+/* Each wave is wider than the screen by 100 viewBox units per side, enough for its sway. */
+.wave {
+  position: absolute;
+  bottom: 0;
+  left: -6.25%;
+  width: 112.5%;
+  height: 100%;
+  transform-origin: 50% 100%;
+  animation-name: sway, swell;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+/* Different, unrelated periods per layer, so the landscape never repeats in step. */
+.mist {
+  animation-duration: 23s, 13s;
+  animation-delay: -4s, -2s;
+}
+
+.aqua {
+  animation-duration: 17s, 10s;
+  animation-delay: -9s, -6s;
+  animation-direction: alternate-reverse, alternate;
+}
+
+.sun {
+  animation-duration: 19s, 11s;
+  animation-delay: -3s, -8s;
+}
+
+.teal {
+  animation-duration: 13s, 9s;
+  animation-delay: -7s, -1s;
+  animation-direction: alternate-reverse, alternate-reverse;
+}
+
+.deep {
+  animation-duration: 15s, 7.5s;
+  animation-delay: -11s, -4s;
+}
+
+/* The shore: a low deep-teal wave the landscape settles into, continuing into the band below. */
+.shore {
+  animation-duration: 21s, 12s;
+  animation-delay: -5s, -3s;
+}
+
+@keyframes sway {
+  from {
+    translate: -2.5% 0;
+  }
+
+  to {
+    translate: 2.5% 0;
+  }
+}
+
+@keyframes swell {
+  from {
+    scale: 1 0.94;
+  }
+
+  to {
+    scale: 1 1.06;
+  }
+}
+
+/* Reduced motion: the landscape stands still. */
+@media (prefers-reduced-motion: reduce) {
+  .wave {
+    animation: none;
+  }
+}
